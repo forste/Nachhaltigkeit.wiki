@@ -1,7 +1,8 @@
-Neue Freizeit-/Recreations-/Ablenkungsaktivitäten
+# Freizeit und Erholung
+- Neue Freizeit-,Erholungs-, Entspannung- und Ablenkungsmöglichkeiten
 - Lokale Natur, Kultur und Nahbeziehungen statt Flugreisen, digitaler Unterhaltung, Fernbeziehungen
 
-Produktion und Konsum
+# Produktion und Konsum
 - Wertschöpfungs- und Produktionsketten verkürzen
 - Instandhaltung, Reparieren und Upgrades statt Neuproduktion
 - Regional oder Lokale Güterproduktion und Instandhaltung bis hin zum Selbstversorger
@@ -9,30 +10,30 @@ Produktion und Konsum
 - Dadurch Einsparungen in Transport, Logistik und Infrastruktur
 - Reduktion von Konsum, gemeinschaftliches Konsumieren von verbliebenen Industriegütern
 
-Arbeit
-- Meetings und Konferenzen online statt in-situ wo möglich
+# Arbeit
+- Internationale Meetings und Konferenzen online statt in-situ
 - Arbeitsreduktion um Selbstversorgungsgrad zu erhöhen
 
-Wohnen
+# Wohnen
 - Verdichtung
 - Lärm- und Luftverschmutzung reduzieren (Autos, Bauarbeiten, ...)
 - Kreislaufwirtschaft, Wiederverwendung und Recycling von existierenden Material
 - Weg von Beton hin zu Holz, Kunststoff?, Erde?
 
-Mobilität
+# Mobilität
 - Autos raus aus den Städten
 - Fahrrad immer Vorrang geben und Autos von Fahrradwegen fernhalten
 - Öffentlicher Verkehr fördern
 - Am Land Fahrgemeinschaften fördern
 - Motoren mit nicht-fossilen Energieträgern (Elektro oder Wasserstoff?)
 
-Ernährung
+# Ernährung
 - Weniger Tierprodukte
 - Lokal, saisonal, bio und verpackungsfrei (Zero Waste) einkaufen
 - Gemüse, Obst und Hülsenfrüchte selbst anbauen (Urban gardening, ...)
 - Basisprodukte kaufen, höherwertige Produkte selbst oder gemeinschaftlich produzieren
 
-Energie
+# Energie
 - dezentral und erneuerbar
 - Reduktion des Verbrauchs durch Verteuerung
 - Ausstieg aus fossilen Energieträgern

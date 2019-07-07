@@ -1,6 +1,3 @@
-
-
-Eine nachhaltige Gesellschaft
 =
 
 Neue Freizeit-/Recreations-/Ablenkungsaktivitäten

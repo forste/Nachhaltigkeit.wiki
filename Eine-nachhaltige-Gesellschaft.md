@@ -1,5 +1,3 @@
-=
-
 Neue Freizeit-/Recreations-/Ablenkungsaktivitäten
 - Lokale Natur, Kultur und Nahbeziehungen statt Flugreisen, digitaler Unterhaltung, Fernbeziehungen
 

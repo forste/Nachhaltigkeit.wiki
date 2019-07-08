@@ -1,17 +1,17 @@
 # Produktion und Konsum
 - Wertschöpfungs- und Produktionsketten verkürzen
-- Instandhaltung, Reparieren und Upgrades statt Neuproduktion
-- Regional oder Lokale Güterproduktion und Instandhaltung bis hin zum Selbstversorger
-- Lokale KMUs um Transportwege der Menschen und Güter zu reduzieren
+- Bestehende Produkte, Anlagen, Gebäude instandhalten, reparieren und verbessern statt Neuproduktion
+- Regionale und lokale Güterproduktion bzw. Instandhaltung bis hin zur Selbstversorgung, um Transportwege der Menschen und Güter zu reduzieren
 - Dadurch Einsparungen in Transport, Logistik und Infrastruktur
 - Reduktion von Konsum, gemeinschaftliches Konsumieren von verbliebenen Industriegütern
 
 # Arbeit
+- Lokaler bzw. regionaler Arbeitsplatz
 - Internationale Meetings und Konferenzen online statt in-situ
 - Arbeitsreduktion um Selbstversorgungsgrad zu erhöhen
 
 # Wohnen
-- Verdichtung um Transportwege zu verkürzen und Bodenversiegelung zu verringern
+- Verdichtung um Transportwege zu verkürzen, Bodenversiegelung zu verringern, und Energieeinsatz für Heizen und Kochen zu reduzieren
 - Lärm- und Luftverschmutzung reduzieren (Autos, Bauarbeiten, ...)
 - Kreislaufwirtschaft, Wiederverwendung und Recycling von existierenden Material
 - Weg von Beton hin zu Holz, Kunststoff?, Erde?
